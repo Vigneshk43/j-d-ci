@@ -10,13 +10,13 @@ pipeline {
 
         stage('Build Image') {
             steps {
-                bat 'docker build -t localhost:5000/abh-app:1 .'
+                bat '"C:\\Users\\HP\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t localhost:5000/abh-app:1 .'
             }
         }
 
         stage('Push Image') {
             steps {
-                bat 'docker push localhost:5000/abh-app:1'
+                bat '"C:\\Users\\HP\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" push localhost:5000/abh-app:1'
             }
         }
     }
